@@ -1,4 +1,4 @@
-> Generated from [docs/troubleshooting.md](https://github.com/rbobillot/lazyrex/blob/2fbe57b2254f3ce54d39c78c6080d77568b1dd61/docs/troubleshooting.md) at `2fbe57b2254f`: edit the source in the repository, not this wiki.
+> Generated from [docs/troubleshooting.md](https://github.com/rbobillot/lazyrex/blob/6803c211265c285282a4ea49432e9d4a5ef999e7/docs/troubleshooting.md) at `6803c211265c`: edit the source in the repository, not this wiki.
 
 # Troubleshooting
 
@@ -27,6 +27,17 @@ stateDiagram-v2
     unreachable --> checking : c checks again
     sshdown --> checking : c checks again
     failed --> checking : c checks again
+    classDef entry fill:#bfdbfe,stroke:#1d4ed8,color:#0f172a
+    classDef step fill:#e2e8f0,stroke:#475569,color:#0f172a
+    classDef decision fill:#fde68a,stroke:#b45309,color:#1c1917
+    classDef caution fill:#fed7aa,stroke:#c2410c,color:#1c1917
+    classDef success fill:#bbf7d0,stroke:#15803d,color:#052e16
+    classDef failure fill:#fecaca,stroke:#b91c1c,color:#450a0a
+    classDef rexside fill:#99f6e4,stroke:#0f766e,color:#042f2e
+    class checking step
+    class online success
+    class mismatch,stopped caution
+    class unreachable,sshdown,failed failure
 ```
 
 | Status | Means | Do |
