@@ -1,4 +1,4 @@
-> Generated from [docs/development.md](https://github.com/rbobillot/lazyrex/blob/fc2ff374f2bd5013c4c478f301433a620477a9c1/docs/development.md) at `fc2ff374f2bd`: edit the source in the repository, not this wiki.
+> Generated from [docs/development.md](https://github.com/rbobillot/lazyrex/blob/3cb04328fd81ff2cec58bf42ab6e7e31f8b96a85/docs/development.md) at `3cb04328fd81`: edit the source in the repository, not this wiki.
 
 # Development
 
@@ -82,6 +82,8 @@ The publish job first creates a draft holding the four archives and `SHA256SUMS`
 **Residual risk, accepted, now closed.** The publish job checks the tag just before it publishes the verified draft, and again just after. In the few seconds between that last check and the publication, an account that can push could once move the tag. The release would then hold the verified commit's binaries under a tag that names another commit, and the job would fail red with the release still public. The human accepted this risk, then closed it with a tag ruleset: a pushed `v*` tag can no longer be moved or deleted. Agents change no repository setting unless the human asks in that session.
 
 The archives are `lazyrex_<version>_<os>_<arch>.tar.gz`, where the version is the tag without its `v`, for `linux` and `darwin` on `amd64` and `arm64`. Each holds a directory of the same name with `lazyrex`, `LICENSE` and `README.md`. `SHA256SUMS` lists the four archives. There is no Windows binary: SSH targets are not available there ([SSH targets](https://github.com/rbobillot/lazyrex/wiki/ssh)).
+
+[install.sh](https://github.com/rbobillot/lazyrex/blob/main/install.sh), served from `main`, installs a release's archive for the user's OS and architecture after checking it against `SHA256SUMS`. Its tests in `tools/workflows` run on Ubuntu and macOS against a fake `curl`.
 
 A release of the tag that already exists, draft or published, makes the job fail and replaces nothing, so running it again after a success fails too. Never move, delete or push a tag again: fix forward with the next version. The tag ruleset refuses a move or a deletion anyway.
 
