@@ -1,4 +1,4 @@
-> Generated from [docs/index.md](https://github.com/rbobillot/lazyrex/blob/6803c211265c285282a4ea49432e9d4a5ef999e7/docs/index.md) at `6803c211265c`: edit the source in the repository, not this wiki.
+> Generated from [docs/index.md](https://github.com/rbobillot/lazyrex/blob/b39214c7550d61ee2aae9508a87107ba1f59230d/docs/index.md) at `b39214c7550d`: edit the source in the repository, not this wiki.
 
 # lazyrex documentation
 
@@ -44,7 +44,7 @@ flowchart LR
 | Change timeouts, refresh intervals, capture size or targets | [Configuration](https://github.com/rbobillot/lazyrex/wiki/configuration) |
 | Understand a status, an error or an exit code | [Troubleshooting](https://github.com/rbobillot/lazyrex/wiki/troubleshooting) |
 | See how the code is laid out | [Architecture](https://github.com/rbobillot/lazyrex/wiki/architecture) |
-| Build, test and contribute | [Development](https://github.com/rbobillot/lazyrex/wiki/development) |
+| Build, test, release and contribute | [Development](https://github.com/rbobillot/lazyrex/wiki/development) |
 
 ## Where things live
 

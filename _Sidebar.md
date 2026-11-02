@@ -1,4 +1,4 @@
-> Generated from [docs/](https://github.com/rbobillot/lazyrex/tree/6803c211265c285282a4ea49432e9d4a5ef999e7/docs) at `6803c211265c`: the whole wiki is generated from docs/, edit it there.
+> Generated from [docs/](https://github.com/rbobillot/lazyrex/tree/b39214c7550d61ee2aae9508a87107ba1f59230d/docs) at `b39214c7550d`: the whole wiki is generated from docs/, edit it there.
 
 - [lazyrex documentation](https://github.com/rbobillot/lazyrex/wiki/Home)
 - [Actions](https://github.com/rbobillot/lazyrex/wiki/actions)
