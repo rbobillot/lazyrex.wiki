@@ -1,8 +1,8 @@
-> Generated from [docs/configuration.md](https://github.com/rbobillot/lazyrex/blob/6803c211265c285282a4ea49432e9d4a5ef999e7/docs/configuration.md) at `6803c211265c`: edit the source in the repository, not this wiki.
+> Generated from [docs/configuration.md](https://github.com/rbobillot/lazyrex/blob/dd8d535cee88736756e4c1d1900e8772616064a2/docs/configuration.md) at `dd8d535cee88`: edit the source in the repository, not this wiki.
 
 # Configuration
 
-> **One optional YAML file sets the `rex` binary and timeout, refresh intervals, capture size, the safety allow-list, key overrides and your targets; every key has a default.** lazyrex reads it once at start, and edits only its `targets` list from the UI.
+> **One optional YAML file sets the `rex` binary and timeout, refresh intervals, capture size, the safety allow-list, key overrides, your targets and experimental switches; every key has a default.** lazyrex reads it once at start, and edits only its `targets` list from the UI.
 
 ## Where it is
 
@@ -52,6 +52,7 @@ Every key is optional. Keys lazyrex does not know are ignored, and kept when laz
 | `capture.max_lines` | `5000` | lines of scrollback kept for the Capture tab, from 1 to 1000000 |
 | `capture.format` | `vt` | `vt` keeps colors, `text` is plain; lazyrex falls back to `text` for good if `rex` rejects `vt` |
 | `safety.allow_actions` | `[]` | exact update or install action names to let through to the confirmation prompt (such as `checkForUpdates`), from the palette, `x` menus and Clients `a`; host, pairing, listener and Tailscale operations are always denied, even when listed here |
+| `experimental.rex_hosts_file` | `false` | lets `w` on Targets write the Rex app hosts file and reload the local Rex server ([SSH targets](https://github.com/rbobillot/lazyrex/wiki/ssh#rex-app-hosts-file-experimental)); off, Status shows how to add the host in the Rex app or with `rex hosts add` instead. `true` or `false` |
 | `keybindings` | `{}` | key overrides: panel, then action name, then a key or a list of keys ([Keys](https://github.com/rbobillot/lazyrex/wiki/keys)) |
 | `targets` | `[]` | targets listed besides the local server and the discovered hosts (below) |
 

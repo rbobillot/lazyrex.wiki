@@ -1,4 +1,4 @@
-> Generated from [docs/keys.md](https://github.com/rbobillot/lazyrex/blob/cd02284d94379596112735a07ff6f947cfc70057/docs/keys.md) at `cd02284d9437`: edit the source in the repository, not this wiki.
+> Generated from [docs/keys.md](https://github.com/rbobillot/lazyrex/blob/dd8d535cee88736756e4c1d1900e8772616064a2/docs/keys.md) at `dd8d535cee88`: edit the source in the repository, not this wiki.
 
 # Keys
 
@@ -65,7 +65,7 @@ The panel of these names is `universal`.
 | | `a` | add a config target, native or SSH | `addTarget` |
 | | `e` | edit a config target | `editTarget` |
 | | `d` | remove a config target (confirm) | `removeTarget` |
-| | `w` | write the Rex app hosts file, then reload the local Rex server (confirm each) | `writeRexHosts` |
+| | `w` | write the Rex app hosts file, then reload the local Rex server (confirm each); refused unless `experimental.rex_hosts_file` is on ([SSH targets](https://github.com/rbobillot/lazyrex/wiki/ssh#rex-app-hosts-file-experimental)) | `writeRexHosts` |
 | `sessions` | `enter` | scope Windows and Blocks to it | `scope` |
 | | `n` | new session (name, working directory) | `newSession` |
 | | `r` | rename | `renameSession` |
