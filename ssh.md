@@ -1,4 +1,4 @@
-> Generated from [docs/ssh.md](https://github.com/rbobillot/lazyrex/blob/37bd158244520c29200142b17ba7d2ed13b93272/docs/ssh.md) at `37bd15824452`: edit the source in the repository, not this wiki.
+> Generated from [docs/ssh.md](https://github.com/rbobillot/lazyrex/blob/cd02284d94379596112735a07ff6f947cfc70057/docs/ssh.md) at `cd02284d9437`: edit the source in the repository, not this wiki.
 
 # SSH targets
 
