@@ -1,4 +1,4 @@
-> Generated from [docs/actions.md](https://github.com/rbobillot/lazyrex/blob/6803c211265c285282a4ea49432e9d4a5ef999e7/docs/actions.md) at `6803c211265c`: edit the source in the repository, not this wiki.
+> Generated from [docs/actions.md](https://github.com/rbobillot/lazyrex/blob/37bd158244520c29200142b17ba7d2ed13b93272/docs/actions.md) at `37bd15824452`: edit the source in the repository, not this wiki.
 
 # Actions
 
@@ -74,6 +74,8 @@ A refused command shows `refused: REASON` and a line in the command log. A form 
 - Its output goes to the command log (the first 200 lines), and a toast says `done (output in the command log)`.
 
 The Targets **Keymap & Actions** tab lists the same actions with their tags, and the server's keymap.
+
+A config reload is local only, however it is typed: `rex config reload`, `api call server.config_reload` or `do config.reload` from the palette, or any API method or action whose name holds `config` and `reload`. It is refused on a native or SSH target and with `-S`, and runs on this machine's server without `REX_SERVER`, after a confirmation. `w` on Targets runs it for you after writing the Rex app hosts file: [Rex app hosts file](https://github.com/rbobillot/lazyrex/wiki/safety#rex-app-hosts-file).
 
 ## Client actions
 
